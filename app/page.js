@@ -719,7 +719,7 @@ URGENT COMMUNITY SUPPORT
 
           <p>
             We have a{" "}
-            <Link href="www.manosunidasor.org/aprender-asl/diccionario">
+            <Link href="https://www.manosunidasor.org/aprender-asl/diccionario">
               searchable Spanish/ASL dictionary
             </Link>{" "}
             available online in our Spanish website.
