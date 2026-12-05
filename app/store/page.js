@@ -31,6 +31,8 @@ import CitizenshipEN from "public/classflyers/citizenship-en.png";
 import CitizenshipES from "public/classflyers/citizenship-es.png";
 
 import LSCLevel2 from "public/classflyers/lsc2.png";
+import LSMLevel1 from "public/classflyers/LSM clases.png";
+
 import LSCLevel1 from "public/images/LSC1.png";
 import AroundTheWorldLatinAmerica from "public/images/AroundtheWordLatinAmerica.png";
 import MultilingualFamilyClasses from "public/classflyers/multilingual.jpg";
@@ -123,7 +125,7 @@ export default function StorePage() {
           <h3 id="spanish-asl-classes">
             Spanish ASL Classes — Starting November 16
           </h3>
-         <div className={classes.imageContainer}>
+          <div className={classes.imageContainer}>
             <Image
               src={SpanishClasses}
               alt="Flyer for Spanish classes"
@@ -307,7 +309,9 @@ export default function StorePage() {
           </p>
 
           <p>
-            <Link href="https://www.zeffy.com/en-US/ticketing/asylum--101">Register here →</Link>
+            <Link href="https://www.zeffy.com/en-US/ticketing/asylum--101">
+              Register here →
+            </Link>
           </p>
         </div>
       </section>
@@ -327,7 +331,7 @@ export default function StorePage() {
           CEUs.
         </p>
 
-        <div className={classes.eventBlock}>
+        {/* <div className={classes.eventBlock}>
           <h3 id="hotline-foundations-training">
             Hotline Foundations: Accessible Communication &amp; Navigation with
             Deaf Immigrant Communities
@@ -401,7 +405,7 @@ export default function StorePage() {
               Register for Hotline Foundations →
             </a>
           </p>
-        </div>
+        </div> */}
 
         <div className={classes.eventBlock}>
           <h3 id="around-the-world-latin-america">
@@ -504,6 +508,51 @@ export default function StorePage() {
             </Link>
           </p>
         </div>
+
+        <div className={classes.eventBlock}>
+          <h3 id="mexican-sign-language">
+            Mexican Sign Language (LSM) Classes — Starting January 25
+          </h3>
+
+          <p>
+            A 10-week Mexican Sign Language class for interpreters and Deaf
+            professionals who are fluent in ASL. Spanish fluency is{" "}
+            <strong>not</strong> required.
+          </p>
+
+          <div className={classes.imageContainer}>
+            <Image
+              src={LSMLevel1} // TODO: import the LSM flyer
+              alt="Mexican Sign Language classes starting January 25, taught by Karen Macias and Richard Villalobos, $150, 2.0 CEUs"
+              className={classes.eventFlyer}
+            />
+          </div>
+
+          <p>
+            Taught by <strong>Karen Macias</strong> and{" "}
+            <strong>Richard Villalobos</strong>, both Deaf interpreters.
+          </p>
+
+          <p>
+            <strong>Start Date:</strong> January 25, 2027
+            <br />
+            <strong>Schedule:</strong> Monday, Wednesday 5-7 Central
+            <br />
+            <strong>Length:</strong> 10 weeks
+            <br />
+            <strong>Format:</strong> Virtual on Zoom
+            <br />
+            <strong>CEUs:</strong> 2.0 CEUs
+            <br />
+            <strong>Cost:</strong> $150, $130 before December 15
+          </p>
+
+          <p>
+            <Link href="https://www.zeffy.com/en-US/ticketing/10-week-lsm-classes-with-karen-and-richard">
+              Register here →
+            </Link>
+          </p>
+        </div>
       </section>
 
       <section className={classes.section} id="driver-education">
@@ -516,27 +565,21 @@ export default function StorePage() {
         </div>
         <div className={classes.eventBlock}>
           <h3 id="permit-classes-october">
-            Deaf-Accessible Permit Classes — Starting October 2026
+            Deaf-Accessible Permit Classes — Starting January 2027
           </h3>
 
           <p>
             Hands United is planning our next round of Deaf-accessible permit
-            classes for October! Classes provide accessible, visual instruction
+            classes for January! Classes provide accessible, visual instruction
             to help Deaf and hard of hearing students prepare for the written
             permit test and better understand driving laws, road signs, and safe
             driving practices.
           </p>
 
           <p>
-            We are currently gathering interest for two class options. Each
-            class will be offered if we have at least{" "}
-            <strong>10 students registered</strong> for that class period.
-          </p>
-
-          <p>
-            <strong>Next Session:</strong> October 2026
+            <strong>Next Session:</strong> January 2027
             <br />
-            <strong>Class Options:</strong> Wednesdays or Fridays
+            <strong>Class Options:</strong> Wednesdays
             <br />
             <strong>Time:</strong>
             <Image

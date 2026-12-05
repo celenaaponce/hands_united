@@ -6,6 +6,10 @@ import logo from "./icon.png";
 import classes from "./page.module.css";
 import TPT from "public/images/tpt.png";
 import ICE from "public/images/ICEcomm.png";
+import LSCLevel1 from "public/images/LSC1.png";
+import LSMLevel1 from "public/classflyers/LSM clases.png";
+
+
 import {
   Clock,
   Handshake,
@@ -293,7 +297,7 @@ URGENT COMMUNITY SUPPORT
           <h2>Now Enrolling</h2>
 
           <div className={classes.featureGrid}>
-            <Link
+            {/* <Link
               href="https://www.manosunidasor.org/aprender-asl/clases/registrarse"
               className={classes.featureCard}
             >
@@ -304,9 +308,9 @@ URGENT COMMUNITY SUPPORT
               <h3>ASL Classes in Spanish</h3>
 
               <p>8-week online classes beginning November 16.</p>
-            </Link>
+            </Link> */}
 
-            <Link href="/store#professionals" className={classes.featureCard}>
+            {/* <Link href="/store#professionals" className={classes.featureCard}>
               <div className={classes.enrollmentImage}>
                 <Image src={Hotline} alt="ASL Classes in Spanish" />
               </div>
@@ -318,7 +322,7 @@ URGENT COMMUNITY SUPPORT
                 accessible communication and navigation when supporting Deaf
                 immigrant communities.{" "}
               </p>
-            </Link>
+            </Link> */}
 
             {/* <Link
               href="/programs/driver-education/register"
@@ -374,6 +378,36 @@ URGENT COMMUNITY SUPPORT
 
               <p>
                 <strong>1.4 CEUs • Asynchronous • Taught in ASL • $100</strong>
+              </p>
+            </Link>
+
+            <Link href="/store#colombian-sign-language" className={classes.featureCard}>
+              <div className={classes.enrollmentImage}>
+                <Image src={LSCLevel1} alt="Colombian Sign Language" />
+              </div>
+
+              <h3>Colombian Sign Language</h3>
+
+              <p>
+                Join Hands United for a 10-week class in Colombian Sign Language
+                (LSC). You'll focus on clear communication and cultural
+                understanding when working with Deaf Colombian immigrants and
+                their families.{" "}
+              </p>
+            </Link>
+
+            <Link href="/store#mexican-sign-language" className={classes.featureCard}>
+              <div className={classes.enrollmentImage}>
+                <Image src={LSMLevel1} alt="ASL Classes in Spanish" />
+              </div>
+
+              <h3>Mexican Sign Language</h3>
+
+              <p>
+                 Join Hands United for a 10-week class in Mexican Sign Language
+                (LSM). You'll focus on clear communication and cultural
+                understanding when working with Deaf Mexican immigrants and
+                their families.{" "}
               </p>
             </Link>
           </div>
