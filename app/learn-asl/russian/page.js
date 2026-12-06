@@ -16,7 +16,7 @@ export default function Ayudar() {
           </h1>
 
           <p>
-            <Link href="/learn-asl/haitian-creole/videos">Здесь</Link>
+            <Link href="/learn-asl/russian/videos">Здесь</Link>
              {" "}вы можете посмотреть наши уроки на русском языке.
           
             <br />
