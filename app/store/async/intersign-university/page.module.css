@@ -21,6 +21,7 @@
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
 }
+
 .backLink {
   display: inline-block;
   margin-bottom: 1.5rem;
@@ -35,4 +36,40 @@
   color: #ccc;
   text-decoration: none;
   font-size: 14px;
+}
+
+/* Sort controls */
+.sortBar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.sortLabel {
+  color: #ddd6cb;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.sortSelect {
+  background-color: #2a2d38;
+  color: #ddd6cb;
+  border: 1px solid #72b200;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.sortSelect:focus {
+  outline: 2px solid #72b200;
+  outline-offset: 2px;
+}
+
+.sortSelect option {
+  background-color: #2a2d38;
+  color: #ddd6cb;
 }

@@ -33,16 +33,16 @@ const intersignCategories = [
     value: "europe",
     icon: "/icons/europe.svg",
   },
-  {
-    label: "Oceania",
-    value: "oceania",
-    icon: "/icons/oceania.svg",
-  },
-  {
-    label: "North America",
-    value: "north-america",
-    icon: "/icons/north-america.svg",
-  },
+  // {
+  //   label: "Oceania",
+  //   value: "oceania",
+  //   icon: "/icons/oceania.svg",
+  // },
+  // {
+  //   label: "North America",
+  //   value: "north-america",
+  //   icon: "/icons/north-america.svg",
+  // },
 
 ];
 
