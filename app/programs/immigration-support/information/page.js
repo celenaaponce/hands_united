@@ -312,7 +312,7 @@ export default function ImmigrationInformationPage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Immigrationn Advocates Network — Find Legal Representation ↗
+            Immigration Advocates Network — Find Legal Representation ↗
           </a>
         </div>
       </section>
